@@ -1,0 +1,68 @@
+MOUNT EDGE HOTEL — CLAY + GLASS
+QUALITY ASSURANCE & MOTION POLISH REPORT
+Build: 25 December 2026
+
+SUMMARY
+The Claymorphism + Glassmorphism visual direction has been retained and refined. The QA pass focused on responsive layout, page consistency, motion coverage, keyboard operation, gallery behavior, booking calculations, form feedback, image stability and reduced-motion support.
+
+PAGES INCLUDED IN THE AUDIT
+- Home
+- About
+- Rooms & rates
+- Facilities & dining
+- Gallery (15 photographs)
+- Reservations / booking
+- Contact
+- Terms & privacy
+- 404 page
+- Legacy /gallery/ route (redirect and fallback page)
+
+FINDINGS AND CHANGES
+1. Motion coverage was uneven. Booking, contact, terms and footer content looked static beside the homepage. The site script now applies staged reveals and staggered entrances across the full page set.
+2. The collapsed mobile menu was visually off-canvas but its links could still enter keyboard focus. It now uses both aria-hidden and inert while closed, restores focus on Escape, and traps focus while open.
+3. The gallery lightbox needed a more reliable initial focus state. It now becomes visible and interactive together, uses dialog semantics, becomes inert when closed, traps focus, supports Escape and arrow-key navigation, and restores focus to the selected photograph.
+4. The lightbox now receives the intrinsic dimensions of each selected source image to reduce layout shifts.
+5. The booking form now enforces a check-out date at least one day after check-in and updates the minimum date dynamically.
+6. The booking estimate remains aligned with the published Rooms & Rates page.
+7. The terms cancellation navigation target was corrected.
+8. All local photographs now have alternative text and intrinsic width/height attributes. Main hero imagery is prioritized; below-the-fold photographs are lazy-loaded.
+9. A reading-progress indicator, softer image movement, image reveals, filter transitions, clay button press states and refined hover feedback complete the motion system.
+10. Reduced-motion preferences disable the movement layer and keep all content visible.
+
+TEST RESULTS
+- 10 HTML routes inspected, including the legacy gallery route.
+- Main pages have one H1, page title, description and viewport declaration.
+- No duplicate element IDs or broken in-page fragment links found.
+- Local images, stylesheets, scripts and page links resolve.
+- All image elements have alt text and intrinsic dimensions.
+- CSS parsed without syntax errors.
+- site.js passed Node.js syntax validation.
+- Responsive layout checked at widths 320, 375, 390, 430, 768, 1024 and 1440 pixels: no horizontal overflow detected on the 9 primary pages.
+- Scroll-reveal coverage exercised on all 9 primary pages: all reveal elements entered view during the viewport sweep; no element remained hidden after a full scroll.
+- Gallery filters verified: Rooms 7, Shared spaces 5, Outside 3, All 15.
+- Gallery grid/list control, lightbox opening, initial focus, Tab/Shift+Tab focus loop, arrow-key navigation, Escape close and focus restoration verified.
+- Mobile menu open/close state, inert behavior, initial focus, Tab/Shift+Tab focus loop and Escape close verified.
+- Booking estimate verified: Triple + Half board + 3 nights = Rs. 72,000.
+- Check-out minimum verified to be the day after check-in; invalid same-day checkout displays a clear validation message.
+- Booking and contact forms both passed a simulated Formspree success response.
+- Reduced-motion emulation verified: motion-enabled class is not set and reveal content remains visible.
+- No JavaScript page errors detected in the interaction checks.
+
+LIMITATIONS / BEFORE DEPLOYMENT
+- Formspree submissions were tested with a mocked success response. No real email was sent during QA. Confirm the Formspree account/endpoint is active and submit a real test enquiry after deployment.
+- Google Fonts and Google Maps are external services and require internet access.
+- The desktop and mobile homepage screenshots are included as preview references; the local photograph paths were checked for every page.
+- Recheck real map rendering, production-domain forms, and mobile browsers before publishing.
+
+PREVIEW
+Extract the ZIP and run START_PREVIEW.bat on Windows. Keep the local server window open while browsing. Python 3 is used when available; otherwise the launcher opens index.html directly.
+
+
+COLOUR / MATERIAL UPDATE — 26 DECEMBER 2026
+- Re-aligned the gold accent to the gold sun in the supplied logo (#e1ae36).
+- Replaced the former terracotta accent with a walnut-brown text accent (#805a35).
+- Preserved the existing forest-green values exactly (#183d34, #244d41, #315e50, plus the supporting moss/sage tones).
+- Added a custom oak-grain texture, used selectively on the homepage fact strip, room availability note and closing call-to-action panels.
+- Added a fine gold footer edge and warmer gold reflections on glass surfaces.
+- The primary clay controls retain their existing forest-green resting state; hover feedback uses the logo gold.
+- CSS parsed without syntax errors; all existing page layouts, motion scripts and form behavior were left in place.

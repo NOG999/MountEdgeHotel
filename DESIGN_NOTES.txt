@@ -1,0 +1,21 @@
+ART DIRECTION: HIGHLAND CLAY / GLASS
+
+Core idea: tactile hospitality with a soft, luminous interface.
+- Warm limestone and mist-toned surfaces give the pages a grounded base.
+- Deep botanical green anchors the hotel identity; ochre and muted terracotta draw from the existing mountain/sun logo.
+- Claymorphism gives physicality to controls, room cards and form surfaces through raised gradients, soft ambient shadows and inset highlights.
+- Glassmorphism is reserved for floating navigation, the homepage availability panel, photo labels and overlays. It is not applied to every content block.
+- Large editorial serif headlines are paired with compact sans-serif utility typography.
+- The supplied photography is the primary visual content. No stock images, fake guest reviews or invented awards are used.
+
+All main visitor pages have been rebuilt around this same system, with page-specific composition rather than repeating one generic template.
+
+MOTION / QA FINISHING PASS
+- Staged entrances for homepage and inner page hero content.
+- Slow, low-amplitude hero image movement and subtle hero booking panel float.
+- Scroll-triggered reveal for content sections, room/facility cards, booking/contact panels, terms content and footer columns.
+- Image-mask reveals and staggered card timing.
+- Animated gallery category changes, modal photo viewer transitions and keyboard focus management.
+- Tactile button press states, menu focus handling and a thin reading progress line.
+- Reduced-motion support and a no-JavaScript fallback that keeps all content visible.
+- QA corrections: cancellation in-page anchor, gallery live count, empty lightbox image source, image dimensions, and date check-out minimum.

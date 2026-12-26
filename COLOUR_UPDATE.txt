@@ -1,0 +1,12 @@
+MOUNT EDGE HOTEL — GOLD & WOOD COLOUR UPDATE
+
+This is a colour/material update to the Claymorphism + Glassmorphism QA build.
+
+- The established forest greens were intentionally preserved: #183d34, #244d41 and #315e50.
+- Gold was tuned to the actual sun mark in the supplied Mount Edge logo (#e1ae36).
+- The former terracotta accent was replaced by a restrained walnut-brown (#805a35).
+- A natural oak grain texture was added selectively to the homepage facts strip, the room note and the page closing panels.
+- Glass navigation, glass booking estimate, clay cards, green primary controls, page layouts and QA motion system are retained.
+- Green primary controls remain green at rest; hover states use the logo gold.
+
+The wood texture is intentionally limited to selected surfaces so it adds warmth without turning every panel into a wood background.
